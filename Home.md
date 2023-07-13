@@ -1,1 +1,1 @@
-Welcome to the note wiki!
+AWSの学習ノートとして活用します。
